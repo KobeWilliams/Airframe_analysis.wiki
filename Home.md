@@ -65,4 +65,27 @@ Wake vortex: A lifting wing has higher pressure on the bottom surface as compare
 Downwash: Downward moving air, caused by a wake vortex in aircraft. 
 
 
+Vortex velocity:  
+	The term that looks like an r is circulation
+ 
+Horseshoe vortex:
+ 
+
+Fundamental equation of lifting line theory:
+ 
+Maximum circulation for elliptical lift distribution:
+ 
+An elliptical lift distribution produces constant downwash.
+Elliptical lift induced drag coefficient:  
+ 
+Elliptical lift induced drag:  
+ 
+
+Vortex lattice method (VLM): A lifting surface is divided into panels, and each panel has a horseshoe vortex 
+ 
+
+ 
+ 
+Far field induced drag:
+ 
 
